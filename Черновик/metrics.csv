@@ -1,0 +1,12 @@
+entity,metric,value
+A,clicks,100
+A,cost,12.50
+A,conversions,5
+B,clicks,75
+B,cost,8.30
+C,clicks,120
+C,cost,15.00
+C,conversions,8
+A,impressions,1000
+B,impressions,800
+C,impressions,1200
